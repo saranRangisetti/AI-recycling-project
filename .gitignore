@@ -1,0 +1,12 @@
+# Temp files (Word/Office lock files)
+~$*
+
+# Claude Code local settings
+.claude/
+
+# Large zip archives (contents already tracked unzipped)
+*.zip
+
+# OS files
+Thumbs.db
+.DS_Store
